@@ -1,0 +1,38 @@
+<main class="container">
+  <header class="cabecalho">
+    <p class="eyebrow">PROJETO DE CATÁLOGO</p>
+    <h1>Catálogo de Equipamentos Astronômicos</h1>
+    <p>Telescópios e acessórios para observação do céu.</p>
+  </header>
+
+  <section class="card">
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Equipamento</th>
+            <th>Marca</th>
+            <th>Especificação</th>
+            <th>Aluno responsável</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each equipamentos}}
+            <tr>
+              <td>{{id}}</td>
+              <td><strong>{{equipamento}}</strong></td>
+              <td>{{marca}}</td>
+              <td>{{especificacao}}</td>
+              <td>{{aluno_responsavel}}</td>
+            </tr>
+          {{/each}}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>Catálogo desenvolvido com Node.js, Express e Handlebars.</p>
+  </footer>
+</main>

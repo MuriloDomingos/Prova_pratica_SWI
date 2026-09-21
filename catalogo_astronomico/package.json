@@ -1,0 +1,13 @@
+{
+  "name": "catalogo-astronomico",
+  "version": "1.0.0",
+  "description": "Catálogo de equipamentos astronômicos com Express e Handlebars",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-handlebars": "^8.0.1"
+  }
+}
